@@ -1,4 +1,4 @@
-# 🔎 Unsupervised Learning Task: K-means and Mean Shift on the Glass Dataset
+# 🔎 Unsupervised Learning: K-means and Mean Shift on the Glass Dataset
 
 Clustering analysis in **Python** (scikit-learn) on the **glass** dataset from OpenML. The project compares two clustering algorithms, **K-means** and **Mean Shift**, and studies how the number of clusters and the bandwidth affect the clustering error (MSE).
 
@@ -36,8 +36,8 @@ glassy = glass.target   # glass type (not used for clustering)
 
 ```
 Unsupervised-Learning-Task/
-├── Unsupervised_learning_task__second_call_.pdf   # Exported report
-├── Unsupervised_learning_task.ipynb               # Notebook with the code
+├── Unsupervised_learning__second_call_.pdf   # Exported report
+├── Unsupervised_learning.ipynb               # Notebook with the code
 └── README.md
 ```
 
